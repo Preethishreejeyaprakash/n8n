@@ -1,0 +1,212 @@
+[
+  {
+    "orderId": "001",
+    "orderDate": "2024-06-01",
+    "customer": {
+      "customerId": "C101",
+      "firstName": "Jeya",
+      "lastName": "Prakash",
+      "email": "jeya@test.com"
+    },
+    "items": [
+      {
+        "productId": "P1",
+        "productName": "Laptop",
+        "category": "Electronics",
+        "quantity": 1,
+        "price": 50000
+      }
+    ],
+    "totalAmount": 50000,
+    "status": "Processing"
+  },
+  {
+    "orderId": "002",
+    "orderDate": "2024-06-02",
+    "customer": {
+      "customerId": "C102",
+      "firstName": "Arun",
+      "lastName": "Kumar",
+      "email": "arun@test.com"
+    },
+    "items": [
+      {
+        "productId": "P2",
+        "productName": "Mouse",
+        "category": "Electronics",
+        "quantity": 2,
+        "price": 800
+      }
+    ],
+    "totalAmount": 1600,
+    "status": "Shipped"
+  },
+  {
+    "orderId": "003",
+    "orderDate": "2024-06-03",
+    "customer": {
+      "customerId": "C103",
+      "firstName": "Priya",
+      "lastName": "Raj",
+      "email": "priya@test.com"
+    },
+    "items": [
+      {
+        "productId": "P3",
+        "productName": "Keyboard",
+        "category": "Electronics",
+        "quantity": 1,
+        "price": 2000
+      }
+    ],
+    "totalAmount": 2000,
+    "status": "Processing"
+  },
+  {
+    "orderId": "004",
+    "orderDate": "2024-06-04",
+    "customer": {
+      "customerId": "C104",
+      "firstName": "Kiran",
+      "lastName": "Das",
+      "email": "kiran@test.com"
+    },
+    "items": [
+      {
+        "productId": "P4",
+        "productName": "Monitor",
+        "category": "Electronics",
+        "quantity": 1,
+        "price": 12000
+      }
+    ],
+    "totalAmount": 12000,
+    "status": "Delivered"
+  },
+  {
+    "orderId": "005",
+    "orderDate": "2024-06-05",
+    "customer": {
+      "customerId": "C105",
+      "firstName": "Divya",
+      "lastName": "Shree",
+      "email": "divya@test.com"
+    },
+    "items": [
+      {
+        "productId": "P5",
+        "productName": "Tablet",
+        "category": "Electronics",
+        "quantity": 1,
+        "price": 15000
+      }
+    ],
+    "totalAmount": 15000,
+    "status": "Processing"
+  },
+  {
+    "orderId": "006",
+    "orderDate": "2024-06-06",
+    "customer": {
+      "customerId": "C106",
+      "firstName": "Rahul",
+      "lastName": "Singh",
+      "email": "rahul@test.com"
+    },
+    "items": [
+      {
+        "productId": "P6",
+        "productName": "Phone",
+        "category": "Electronics",
+        "quantity": 1,
+        "price": 30000
+      }
+    ],
+    "totalAmount": 30000,
+    "status": "Cancelled"
+  },
+  {
+    "orderId": "007",
+    "orderDate": "2024-06-07",
+    "customer": {
+      "customerId": "C107",
+      "firstName": "Meena",
+      "lastName": "K",
+      "email": "meena@test.com"
+    },
+    "items": [
+      {
+        "productId": "P7",
+        "productName": "Headphones",
+        "category": "Electronics",
+        "quantity": 2,
+        "price": 2500
+      }
+    ],
+    "totalAmount": 5000,
+    "status": "Processing"
+  },
+  {
+    "orderId": "008",
+    "orderDate": "2024-06-08",
+    "customer": {
+      "customerId": "C108",
+      "firstName": "Suresh",
+      "lastName": "Babu",
+      "email": "suresh@test.com"
+    },
+    "items": [
+      {
+        "productId": "P8",
+        "productName": "Camera",
+        "category": "Electronics",
+        "quantity": 1,
+        "price": 25000
+      }
+    ],
+    "totalAmount": 25000,
+    "status": "Refunded"
+  },
+  {
+    "orderId": "009",
+    "orderDate": "2024-06-09",
+    "customer": {
+      "customerId": "C109",
+      "firstName": "Anu",
+      "lastName": "R",
+      "email": "anu@test.com"
+    },
+    "items": [
+      {
+        "productId": "P9",
+        "productName": "Printer",
+        "category": "Electronics",
+        "quantity": 1,
+        "price": 8000
+      }
+    ],
+    "totalAmount": 8000,
+    "status": "Processing"
+  },
+  {
+    "orderId": "010",
+    "orderDate": "2024-06-10",
+    "customer": {
+      "customerId": "C110",
+      "firstName": "Vikram",
+      "lastName": "Rao",
+      "email": "vikram@test.com"
+    },
+    "items": [
+      {
+        "productId": "P10",
+        "productName": "Smart Watch",
+        "category": "Electronics",
+        "quantity": 1,
+        "price": 7000
+      }
+    ],
+    "totalAmount": 7000,
+    "status": "Shipped"
+  }
+]
